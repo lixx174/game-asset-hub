@@ -1,0 +1,5 @@
+### 生成二维码-local
+GET http://localhost:19000/game-asset-hub/game-for-peace/qr-code/create
+
+### 生成二维码-prod
+GET https://qinghaotech.com/game-asset-hub/game-for-peace/qr-code/create

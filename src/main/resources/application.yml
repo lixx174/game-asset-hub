@@ -1,0 +1,18 @@
+server:
+  port: 19000
+  servlet:
+    context-path: /game-asset-hub
+
+spring:
+  application:
+    name: game-asset-hub
+
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/play_buddy?useUnicode=true&characterEncoding=utf-8&isSSL=false
+#    username: root
+#    password: root
+
+application:
+  game-for-peace:
+#    authorize-endpoint: http://172.17.1.194:19000/game-for-peace/authorize
+    authorize-endpoint: https://qinghaotech.com/game-asset-hub/game-for-peace/authorize
